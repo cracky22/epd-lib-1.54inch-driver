@@ -1,6 +1,6 @@
-# Arduino libraries for Waveshare e-paper series
-Arduino libraries for Waveshare e-paper series
-## Hardware connection (e-Paper --> Arduino)
+# Arduino libraries for Waveshare e-paper
+Arduino libraries for Waveshare e-paper
+## Hardware connection (e-Paper => Arduino)
     3.3V --> 3V3
     GND  --> GND
     DIN  --> D11
@@ -18,14 +18,8 @@ Arduino libraries for Waveshare e-paper series
 2.  Open the project (arduino/epd-demo/epd-demo.ino)
 3.  Compile and upload the program.
 4.  The e-Paper will display strings, shapes and images.
-*   The RAM of Arduino UNO is only 2K. However, these 3 e-paper displays: 
-1.54" B/7.5"/7.5" B
-cannot support partial update of the frame memory (that is, unable to completely 
-update one frame by updating partial of it several times).
-Therefore the Arduino examples for them can only display static images.
-The following products are not affected:
-1.54"/2.13"/2.13" B/2.7"/2.7" B/2.9"/2.9" B/4.2"/4.2 B.
-## Supported models
-1.54"/1.54" B/2.13"/2.13" B/2.7"/2.7" B/2.9"/2.9" B/4.2"/4.2 B/7.5"/ 7.5" B
 
-![e-paper display](http://www.waveshare.com/img/devkit/general/e-Paper-Modules-CMP.jpg)
+## Supported model
+1.54"
+
+![e-paper display](https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/1/_/1.54inch-e-paper-module-3_4.jpg)
